@@ -1,0 +1,7 @@
+path: C:/Users/jorda/Downloads/Accident detection.v3i.yolov8/dataset_80_10_10
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 7
+names: ['Accident', 'NoAcciednt', 'car', 'mild', 'moderate', 'motor cycle', 'severe']
